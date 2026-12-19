@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Task Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+    
+        
+        <aside class="sidebar">
+    
+            <h2>Daily Planner</h2>
+    
+            <nav>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#tasks">My Tasks</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#calendar">Calendar</a>
+            </nav>
+    
+        </aside>
+
+        <main class="main-content">
+        
+           
+            <header class="header">
+        
+                <div>
+                    <h1>Good Morning!</h1>
+                    <p>Let's organize your day.</p>
+                    <p id="current-date"></p>
+                </div>
+        
+                <button id="add-task">
+                    + Add New Task
+                </button>
+        
+            </header>
+            <section class="statistics">
+            
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <h2 id="total-count">0</h2>
+                </div>
+            
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <h2 id="completed-count">0</h2>
+                </div>
+            
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <h2 id="pending-count">0</h2>
+                </div>
+            
+            </section>
+            <section class="progress-section">
+            
+                <h2>Today's Progress</h2>
+            
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+            
+                <p id="progress-text">0% Completed</p>
+            
+            </section>
+            <section id="schedule">
+            
+                <h2>Today's Schedule</h2>
+            
+                <div id="task-list">
+            
+                    <!-- JavaScript will display tasks here -->
+            
+                </div>
+            
+            </section>
+            
+        </main>
+            
+    </div>
+
+<!-- Add Task Form -->
+
+<section id="task-form-section" class="task-form-section">
+
+    <h2>Create New Task</h2>
+
+    <form id="task-form">
+
+        <!-- Task Title -->
+        <div class="form-group">
+            <label for="task-title">Task Title</label>
+
+            <input type="text" id="task-title" placeholder="Enter your task" required>
+        </div>
+
+
+        <!-- Description -->
+        <div class="form-group">
+            <label for="task-description">Description</label>
+
+            <textarea id="task-description" placeholder="Enter task description"></textarea>
+        </div>
+
+
+        <!-- Date -->
+        <div class="form-group">
+            <label for="task-date">Schedule Date</label>
+
+            <input type="date" id="task-date" required>
+        </div>
+
+
+        <!-- Category -->
+        <div class="form-group">
+            <label for="task-category">Category</label>
+
+            <select id="task-category" required>
+
+                <option value="">Select Category</option>
+                <option value="Personal">Personal</option>
+                <option value="Learning">Learning</option>
+                <option value="Work">Work</option>
+                <option value="Study">Study</option>
+                <option value="Health">Health</option>
+
+            </select>
+        </div>
+
+
+        <!-- Start Time -->
+        <div class="form-group">
+            <label for="start-time">Start Time</label>
+
+            <input type="time" id="start-time" required>
+        </div>
+
+
+        <!-- End Time -->
+        <div class="form-group">
+            <label for="end-time">End Time</label>
+
+            <input type="time" id="end-time" required>
+        </div>
+
+
+        <!-- Priority -->
+        <div class="form-group">
+            <label for="task-priority">Priority</label>
+
+            <select id="task-priority">
+
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High</option>
+
+            </select>
+        </div>
+
+
+        <!-- Buttons -->
+        <div class="form-buttons">
+
+            <button type="submit">
+                Save Task
+            </button>
+
+            <button type="button" id="cancel-task">
+                Cancel
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+
+    
+</body>
+</html>

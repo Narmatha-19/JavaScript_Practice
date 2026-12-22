@@ -78,3 +78,39 @@ function outer() {
 const result = outer();
 
 result();
+
+//object destruction
+const user = {
+    nname: "Arun",
+    aage: 24,
+    ccity: "Chennai"
+};
+
+// const { nname, aage, ccity } = user;
+
+// console.log(nname);
+// console.log(aage);
+// console.log(ccity);
+
+const { ccity, nname } = user;
+console.log(ccity);
+console.log(nname);
+
+const numbers = [10, 20, 30, 40];
+
+const [first, , third] = numbers;
+
+console.log(first); // 10
+console.log(third); // 30
+
+const product = {
+    name: "Laptop",
+    price: 50000
+};
+
+const updated = {
+    ...product,
+    price: 45000
+};
+
+console.log(updated)

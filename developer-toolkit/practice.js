@@ -114,3 +114,53 @@ const updated = {
 };
 
 console.log(updated)
+
+//practice
+
+class BankAccount {
+
+    constructor(owner, balance = 0) {
+        this.owner = owner;
+        this.balance = balance;
+    }
+
+    deposit(amount) {
+        this.balance += amount;
+    }
+
+    withdraw(amount) {
+        if (amount > this.balance) {
+            return "Insufficient balance";
+        }
+
+        this.balance -= amount;
+    }
+
+    getBalance() {
+        return this.balance;
+    }
+}
+
+const account = new BankAccount("Arun", 5000);
+
+account.deposit(2000);
+
+account.withdraw(1000);
+
+console.log(account.getBalance());
+
+//Static methods
+
+class Calculator {
+
+    static add(a, b) {
+        return a + b;
+    }
+
+    static multiply(a, b) {
+        return a * b;
+    }
+}
+
+console.log(Calculator.add(10, 30));
+
